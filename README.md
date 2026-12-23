@@ -14,3 +14,11 @@ cp etl/kettle.properties.example etl/kettle.properties
 ```
 
 Sigue [`etl/README_ETL.md`](etl/README_ETL.md) para continuar la implementación y ejecutar los jobs de ejemplo.
+
+## Base de datos
+
+El esquema relacional y dimensional del proyecto se encuentra en [`AlquilerStands-DB.sql`](AlquilerStands-DB.sql). Las transformaciones activas de Pentaho/Kettle están en `etl/`; la antigua carpeta `copia/` con versiones obsoletas de las transformaciones fue eliminada para evitar duplicados.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
