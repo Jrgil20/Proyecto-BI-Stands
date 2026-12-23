@@ -1,0 +1,13 @@
+# Plantilla de variables para Pentaho Data Integration (Kettle)
+# Copia este archivo a `etl/kettle.properties` y completa los valores locales.
+# NO subas `etl/kettle.properties` con credenciales reales al repositorio (está en .gitignore).
+
+# Variables referenciadas en las transformaciones (.ktr) y jobs (.kjb)
+DB_NAME=alquilerStands
+SRC_DB_NAME=alquilerStands_src
+
+# Parámetros opcionales de conexión local (ajustar según tu entorno)
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=usuario
+DB_PASSWORD=cambiar_me

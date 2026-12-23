@@ -3,7 +3,14 @@
 ### ETL (ExpoEventos)
 Encuentra los artefactos iniciales para los procesos ETL en la carpeta `etl/`.
 
-- `etl/README_ETL.md`: instrucciones y pasos rápidos para ejecutar los jobs.
-- `etl/kettle.properties`: archivo de variables (NO subir a repositorio con credenciales reales).
+- [`etl/README_ETL.md`](etl/README_ETL.md): instrucciones y pasos rápidos para ejecutar los jobs.
+- [`etl/kettle.properties.example`](etl/kettle.properties.example): plantilla de variables de conexión para Kettle.
 
-Sigue `etl/README_ETL.md` para continuar la implementación y ejecutar los jobs de ejemplo.
+#### Configuración inicial de variables
+Copia la plantilla antes de ejecutar los jobs en Pentaho/Spoon (el archivo `etl/kettle.properties` está ignorado en `.gitignore` para no exponer credenciales reales):
+
+```bash
+cp etl/kettle.properties.example etl/kettle.properties
+```
+
+Sigue [`etl/README_ETL.md`](etl/README_ETL.md) para continuar la implementación y ejecutar los jobs de ejemplo.
